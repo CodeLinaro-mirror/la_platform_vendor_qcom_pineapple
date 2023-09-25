@@ -548,7 +548,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
      ro.mediaserver.64b.enable=true
 
 # Enable support for APEX updates
-#$(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
 
 ifneq ($(TARGET_USES_QMAA), true)
 ifeq ($(TARGET_USES_QMAA_OVERRIDE_ANDROID_CORE),true)
