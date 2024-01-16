@@ -256,6 +256,13 @@ PRODUCT_PROPERTY_OVERRIDES += \
     ro.vendor.beluga.s=0x900 \
     ro.vendor.beluga.t=0x240
 
+# Below perf props should be part of vendor/build.prop
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.vendor.extension_library=libqti-perfd-client.so \
+    ro.vendor.perf-hal.ver=3.0 \
+    ro.vendor.perf.scroll_opt=1 \
+    vendor.perf.framepacing.enable=1
+
 ###########
 # Target naming
 PRODUCT_NAME := pineapple
@@ -537,6 +544,8 @@ endif
 
 #qspa service
 PRODUCT_PACKAGES += vendor.qti.qspa-service qspa-testclient
+
+PRODUCT_PACKAGES += qspa.rc
 
 ##Armv9-Tests##
 PRODUCT_PACKAGES_DEBUG += bti_test_prebuilt \
