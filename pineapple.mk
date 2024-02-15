@@ -37,7 +37,6 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 
 # Set GRF/Vendor freeze properties
 BOARD_SHIPPING_API_LEVEL := 34
-BOARD_API_LEVEL := 34
 
 # Opt out of 16K alignment changes
 PRODUCT_MAX_PAGE_SIZE_SUPPORTED := 4096
@@ -176,6 +175,10 @@ PRODUCT_SHIPPING_API_LEVEL := 34
 # Set kernel version and ion flags
 TARGET_KERNEL_VERSION := 5.15
 TARGET_USES_NEW_ION := true
+
+# Skip VINTF checks for kernel configs.
+# Kernel team remove this flag after dependencies are merged. b/272479887.
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
 
 # Disable DLKM generation until build support is available
 TARGET_KERNEL_DLKM_DISABLE := true
@@ -466,7 +469,7 @@ PRODUCT_ENABLE_DUMPSTATE_SUPPORT := true
 PRODUCT_FULL_TREBLE_OVERRIDE := true
 PRODUCT_VENDOR_MOVE_ENABLED := true
 PRODUCT_COMPATIBLE_PROPERTY_OVERRIDE := true
-BOARD_SYSTEMSDK_VERSIONS := 34
+# BOARD_SYSTEMSDK_VERSIONS := 34
 
 ifeq (true,$(BUILDING_WITH_VSDK))
     ALLOW_MISSING_DEPENDENCIES := true
