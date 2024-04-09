@@ -468,7 +468,7 @@ PRODUCT_COMPATIBLE_PROPERTY_OVERRIDE := true
 # BOARD_SYSTEMSDK_VERSIONS := 34
 
 ifeq (true,$(BUILDING_WITH_VSDK))
-    ALLOW_MISSING_DEPENDENCIES := true
+    ALLOW_MISSING_DEPENDENCIES := false
     TARGET_SKIP_CURRENT_VNDK := true
     -include vendor/qcom/vsdk_snapshots_config/config.mk
 else
