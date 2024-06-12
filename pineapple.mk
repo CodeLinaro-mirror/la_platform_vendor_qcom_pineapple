@@ -207,7 +207,7 @@ TARGET_KERNEL_DLKM_FASTRPC_OVERRIDE := true
 TARGET_KERNEL_DLKM_LIMITS_OVERRIDE := false
 TARGET_KERNEL_DLKM_FINGERPRINT_OVERRIDE := true
 TARGET_KERNEL_DLKM_SPU_OVERRIDE := true
-TARGET_KERNEL_DLKM_EVA_OVERRIDE := true
+TARGET_KERNEL_DLKM_EVA_OVERRIDE := false
 #####Dynamic partition Handling
 ###
 #### Turning this flag to TRUE will enable dynamic partition/super image creation.
